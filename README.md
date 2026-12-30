@@ -1,17 +1,81 @@
-# 👋 Hi, I'm Artenis
-I build **AI-powered automation systems** for service businesses — production n8n workflows that handle the work people don't want to do (chasing payments, qualifying leads, publishing content, scheduling, social posting), powered by **Groq / OpenAI / Anthropic**.
+# Artenis Alija
 
-On the side, I'm a **Backend & DevOps engineer** (Python, Docker, AWS, Kubernetes) with a 30-day cybersecurity foundation covering both blue team and red team basics.
+**AI Security Researcher · Backend & DevOps Engineer**
 
-I keep my GitHub **intentional**: every project here is fully built, documented, and deployable. Start with the automations below — the rest of the projects come after.
+I specialize in **offensive security** for cloud-native and AI-powered infrastructure — bug bounty hunting, web application penetration testing, and security assessments for SaaS platforms. My work focuses on finding real vulnerabilities in production systems through authorized programs on **YesWeHack**, **Intigriti**, and **HackerOne**.
+
+On the engineering side, I build backend systems and DevOps pipelines in **Python, Docker, AWS, and Kubernetes**, and design **AI-powered automation workflows** using Groq, OpenAI, and Anthropic APIs.
 
 ---
 
-## 🤖 AI & Automation
+## Security Research
 
-I build production AI-powered automation systems — mostly on **n8n** + **Groq / OpenAI / Anthropic** — for real service businesses. Lead qualification, payment chasing, content publishing, scheduling, social posting. Every repo below is a working, importable workflow you can self-host.
+| Type of business | Focus |
+|---|---|
+| [Marketing data platform](https://github.com/artenisalija/marketing-data-saas-security-assessment) | Account separation, member roles, file access, offboarding |
+| [Online retailer](https://github.com/artenisalija/online-retailer-security-assessment) | Customer data, addresses, saved profiles, photo uploads |
+| [Digital bank](https://github.com/artenisalija/digital-bank-security-assessment) | Login redirect validation, unauthenticated API access |
+| [Online marketplace](https://github.com/artenisalija/online-marketplace-security-assessment) | Member data, seller settings, session handling |
+| [Wallet and login API provider](https://github.com/artenisalija/wallet-api-security-assessment) | Tenant isolation, request signing, policy enforcement |
+| [Media and streaming company](https://github.com/artenisalija/media-streaming-security-assessment) | Shared login, token forgery, profile access |
+| [Event and ticketing company](https://github.com/artenisalija/event-ticketing-security-assessment) | Administrative functions, role tampering, token validation |
+| [Cloud provider](https://github.com/artenisalija/cloud-provider-security-assessment) | Server-side requests, file handling, organization separation |
+| [HR software provider](https://github.com/artenisalija/hr-saas-security-assessment) | Tenant isolation, server-side requests, stored script |
+| [Online community platform](https://github.com/artenisalija/community-platform-security-assessment) | Private profile fields, moderation access |
+| [Business services provider](https://github.com/artenisalija/business-services-security-assessment) | Role-based access (methodology only) |
+| [Online shop](https://github.com/artenisalija/webshop-security-methodology) | Customer accounts, recovery, basket (methodology only) |
 
-> The list below auto-updates daily from my public GitHub repositories — any new public automation repo I push appears here automatically.
+Companies are never named. Each write-up lists the procedures used and, where shown, the checks that held. Anything reportable goes only to the company, through its program.
+
+---
+
+## Projects
+
+### Open PDF Converter
+Free, privacy-first, browser-based PDF toolkit. All processing runs **locally in your browser** — no uploads, no servers, no tracking. Supports format conversion, OCR, editing, security, signing, redacting, and form filling.
+
+**Tech:** React · Tailwind CSS · pdf-lib · pdfjs-dist · tesseract.js · docx · xlsx
+**Links:** [App](https://artenisalija.github.io/OpenPDFConverter) · [Repo](https://github.com/artenisalija/OpenPDFConverter)
+
+---
+
+### BotShield
+Open-source, self-hosted bot protection framework with an SDK-first integration model and optional Cloudflare Worker deployment. Works across stacks (custom apps, WordPress, Webflow).
+
+**Tech:** TypeScript · Cloudflare Workers · FastAPI · Docker
+**Link:** [Repo](https://github.com/artenisalija/Bot-Snatcher)
+
+---
+
+### Developer Utility Toolkit
+Security-focused, modular Python CLI for format conversion, encoding/decoding, hashing, validation, sitemap generation, and image utilities. CI-enforced quality gates and optional Docker distribution.
+
+**Tech:** Python · Typer · DefusedXML · Pytest · Ruff · MyPy · Bandit · GitHub Actions · Docker
+**Links:** [PyPI](https://pypi.org/project/developer-utility-toolkit/) · [Repo](https://github.com/artenisalija/developer-utility-kit)
+
+---
+
+### Open Job Board EU
+Open-source job platform that scrapes EU company career pages, extracts postings via FastAPI, and serves a searchable React frontend.
+
+**Tech:** Python · FastAPI · React · Docker Compose · GitHub Actions
+**Links:** [Live](https://artenisalija.github.io/Open-Job-Board-EU/) · [Repo](https://github.com/artenisalija/Open-Job-Board-EU)
+
+---
+
+### README Combiner — VS Code Extension
+Published extension that combines all README files in a project into one document.
+
+**Tech:** TypeScript · VS Code Extension API
+**Links:** [Marketplace](https://marketplace.visualstudio.com/items?itemName=artenisalija.readme-combiner) · [Code](https://github.com/artenisalija/Combine-ReadMe)
+
+---
+
+## AI & Automation
+
+Production AI-powered automation systems on **n8n** + **Groq / OpenAI / Anthropic** for service businesses — lead qualification, payment chasing, content publishing, scheduling, social posting.
+
+> The list below auto-updates daily from my public GitHub repositories.
 
 <!-- AI-AUTOMATIONS:START -->
 <!-- This block is auto-generated by .github/workflows/refresh-automations.yml — do not edit by hand. -->
@@ -27,104 +91,3 @@ I build production AI-powered automation systems — mostly on **n8n** + **Groq 
 <!-- AI-AUTOMATIONS:END -->
 
 ---
-
-## 🚀 Projects
-
-### 📄 Open PDF Converter  
-Free, privacy-first, browser-based PDF toolkit. All file processing runs **locally in your browser** — no uploads, no servers, no tracking.
-Supports a full suite of PDF operations: format conversion (Word, Excel, PowerPoint, images, text), OCR, editing, security, and advanced tools like signing, redacting, and form filling.
-
-**Tech:** React (CRA) · Tailwind CSS · pdf-lib · pdfjs-dist · tesseract.js · docx · xlsx · jszip · jspdf · file-saver  
-**Features:** Convert · OCR · Merge/Split · Compress · Rotate/Reorder · Watermark · Sign · Redact · Fill Forms · Add Page Numbers · Repair  
-**Status:** ✅ Active / Open Source
-
-👉 **App:** https://artenisalija.github.io/OpenPDFConverter  
-👉 **Repo:** https://github.com/artenisalija/OpenPDFConverter
-
----
-
-### 🛡️ BotShield  
-Open-source, self-hosted bot protection framework with an SDK-first integration model and optional user-owned Cloudflare Worker deployment.  
-Designed to work across stacks (custom apps, WordPress, Webflow) while keeping hosting fully in the user's control.
-
-**Tech:** TypeScript · Cloudflare Workers · FastAPI · Docker · SDK Packaging  
-**Status:** ✅ Active / Open Source
-
-👉 **Repo:** https://github.com/artenisalija/Bot-Snatcher
-
----
-
-### 🛠 Developer Utility Toolkit
-Security-focused, modular, format-aware Python CLI for common developer tasks including format conversion, encoding/decoding, hashing, validation, sitemap generation, and image utilities.
-Designed with secure defaults, deterministic one-step transformations, CI-enforced quality gates, and optional Docker distribution via GHCR.
-
-**Tech:** Python · Typer · DefusedXML · Pillow (optional) · Pytest · Ruff · MyPy · Bandit · GitHub Actions · Docker · GHCR  
-**Features:** Format Detection · Direct Conversions · JSON/XML Format & Validate · Encoding Utilities · 20+ Hash/Checksum Algorithms · Interactive Mode · Sitemap Tools · Local History  
-**Status:** ✅ Active / Maintained
-
-👉 **PyPI:** https://pypi.org/project/developer-utility-toolkit/<br>
-👉 **Docker (GHCR):** ghcr.io/artenisalija/developer-utility-kit<br>
-👉 **Repo:** [https://github.com/artenisalija/developer-utility-toolkit/](https://github.com/artenisalija/developer-utility-kit)
-
----
-
-### 🇪🇺 Open Job Board EU  
-Open-source job platform that scrapes EU company career pages, extracts job postings, serves them via **FastAPI**, and provides a searchable **React** frontend.  
-Built to be fully GitHub-friendly with **GitHub Actions automation**, **Docker Compose**, and public deployment support.
-
-**Tech:** Python · FastAPI · React · Docker Compose · GitHub Actions · Web Scraping  
-**Status:** ✅ Live / Active
-
-👉 **Repo:** https://github.com/artenisalija/Open-Job-Board-EU   
-👉 **Public Link:** https://artenisalija.github.io/Open-Job-Board-EU/
-
----
-
-### 🧩 README Combiner – VS Code Extension  
-**Published** open-source VS Code extension that combines all README files in a project into one.
-
-**Tech:** TypeScript · VS Code Extension API  
-**Status:** ✅ Live on VS Code Marketplace
-
-👉 **Marketplace:** https://marketplace.visualstudio.com/items?itemName=artenisalija.readme-combiner  
-👉 **Code:** https://github.com/artenisalija/Combine-ReadMe
-
----
-
-### 🐍 30 Days of Python, Docker & DevOps  
-A 30-day end-to-end challenge building **containerized backend systems** and deploying them using **Docker, CI/CD, AWS, and Kubernetes**.
-
-**Tech:** Python · FastAPI · Docker · GitHub Actions · AWS · Kubernetes · PostgreSQL  
-**Status:** ✅ Completed (30/30)
-
-👉 **Repo:** https://github.com/artenisalija/Python-in-30-days?tab=readme-ov-file#30-days-of-python--devops
-
----
-
-### 🔐 Cybersecurity 0→100 Challenge  
-A 30-day hands-on intensive covering both red team and blue team fundamentals — from Linux internals and network recon to exploitation, privilege escalation, malware analysis, and threat hunting.
-
-**Covered:** Linux · Networking · OSINT · Web Exploitation (SQLi, XSS, LFI, File Upload) · Metasploit · Linux & Windows PrivEsc · Active Directory · Log Analysis · SIEM · Malware Analysis · Python Security Tooling  
-**Labs:** OverTheWire · VulnHub · DVWA · Juice Shop · HackTheBox · CyberDefenders · LetsDefend  
-**Status:** ✅ Completed (30/30)
-
-👉 **Repo:** [https://github.com/artenisalija/cybersecurity-0-100-challenge](https://github.com/artenisalija/Cybersecurity-in-30-days)
-
----
-
-### 🔐 LinkedIn AI Auto-Poster 
-Automatically posts AI-generated LinkedIn content 3× per day, sourced from trending discussions across Reddit, Hacker News, Dev.to, Lobste.rs, Medium, and Product Hunt — powered by your choice of Groq, OpenAI, or Anthropic.
-
-How It Works
-
-Schedule (3×/day)
-  → Fetch Reddit + HN + Dev.to + Lobste.rs (+ any custom sources)
-  → Normalize & merge all posts
-  → Pick top 6 by score → build prompt
-  → AI generates LinkedIn post (Groq / OpenAI / Anthropic)
-  → Post to LinkedIn via API
-
-
-👉 **Repo:** [https://github.com/artenisalija/linkedin-ai-autoposter](https://github.com/artenisalija/linkedin-ai-autoposter)
-
-
