@@ -12,6 +12,7 @@ On the engineering side, I build backend systems and DevOps pipelines in **Pytho
 
 | Type of business | Focus |
 |---|---|
+| [DevOps platform](https://github.com/artenisalija/devops-platform-security-assessment) | Team separation, AI assistant consent, roles, cloud infrastructure |
 | [Marketing data platform](https://github.com/artenisalija/marketing-data-saas-security-assessment) | Account separation, member roles, file access, offboarding |
 | [Online retailer](https://github.com/artenisalija/online-retailer-security-assessment) | Customer data, addresses, saved profiles, photo uploads |
 | [Digital bank](https://github.com/artenisalija/digital-bank-security-assessment) | Login redirect validation, unauthenticated API access |
