@@ -12,6 +12,7 @@ On the engineering side, I build backend systems and DevOps pipelines in **Pytho
 
 | Type of business | Focus |
 |---|---|
+| [Recruitment platform](https://github.com/artenisalija/recruitment-platform-security-assessment) | Company separation, job ads, uploads, cloud storage |
 | [Digital identity platform](https://github.com/artenisalija/digital-identity-platform-security-assessment) | Organization separation, certificates, protected fields, offboarding |
 | [DevOps platform](https://github.com/artenisalija/devops-platform-security-assessment) | Team separation, AI assistant consent, roles, cloud infrastructure |
 | [Marketing data platform](https://github.com/artenisalija/marketing-data-saas-security-assessment) | Account separation, member roles, file access, offboarding |
